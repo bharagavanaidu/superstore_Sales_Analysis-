@@ -2,7 +2,7 @@
 
 📌 Project Overview
 
-This project was created as part of a Data Analyst Internship – Task 2: Data Visualization and Storytelling.
+This project was created as part of a Data Analyst 
 
 The objective of the project is to create Power BI visualizations that communicate data effectively and highlight meaningful business insights.
 
